@@ -1,2 +1,2 @@
 # Telegram MarketBot
-Python (aiogram) bilan yozilgan narx solishtirish bot.
+Python (aiogram) bilan yozilgan narx solishtirish bot. 
